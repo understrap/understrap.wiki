@@ -2,9 +2,12 @@
 
 ***
 Stats:
-
+[![Website](https://img.shields.io/website-up-down-green-red/https/understrap.com.svg?style=flat-square)](https://understrap.com)
+[![GitHub release](https://img.shields.io/github/release/holger1411/understrap.svg?style=flat-square)]()
+[![Bower](https://img.shields.io/bower/v/understrap.svg?style=flat-square)]()
 [![GitHub issues](https://img.shields.io/github/issues/holger1411/understrap.svg?style=flat-square)](https://github.com/holger1411/understrap/issues)
-[![Bower](https://img.shields.io/bower/v/understrap.svg?maxAge=2592000)]()
+
+
 
 ***
 
@@ -13,7 +16,7 @@ UnderStrap is a Open Source (GNU GPL 2+) starter theme / theme framework for Wor
 More infos on: https://understrap.com
 
 This theme is developed by this awesome guys: 
-https://github.com/holger1411/understrap/graphs/contributors
+[![GitHub contributors](https://img.shields.io/github/contributors/holger1411/understrap.svg)](https://github.com/holger1411/understrap/graphs/contributors)
 
 and me: 
 https://github.com/holger1411
