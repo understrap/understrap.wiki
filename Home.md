@@ -7,7 +7,6 @@ Stats:
 [![Bower](https://img.shields.io/bower/v/understrap.svg?style=flat-square)](http://bower.io)
 [![GitHub issues](https://img.shields.io/github/issues/holger1411/understrap.svg?style=flat-square)](https://github.com/holger1411/understrap/issues)
 
-
 ***
 
 UnderStrap is a Open Source (GNU GPL 2+) starter theme / theme framework for WordPress.
