@@ -20,5 +20,5 @@ and me:
 https://github.com/holger1411
 
 Have a question or direct feedback? Chat with me via Gitter:
-[![Gitter](https://img.shields.io/gitter/room/holger1411/understrap.svg?maxAge=2592000?style=flat-square)](https://gitter.im/holger1411/understrap)
+[![Gitter](https://img.shields.io/gitter/room/holger1411/understrap.svg?style=flat-square)](https://gitter.im/holger1411/understrap)
 
